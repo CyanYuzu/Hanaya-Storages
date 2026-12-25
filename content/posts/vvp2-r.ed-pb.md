@@ -25,7 +25,7 @@ draft: false
 
 # 下载
 
-[点击下载](https://opl.cyanyuzu.work/@s/kRi01OK3)
+[点击下载](https://opl.cyanyuzu.work/@s/vvp2)
 
 分享码: 缘灯的生日(4位数字)
 

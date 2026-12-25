@@ -25,7 +25,7 @@ draft: false
 
 # 下载
 
-[点击下载](https://opl.cyanyuzu.work/@s/oIajZwnU)
+[点击下载](https://opl.cyanyuzu.work/@s/vvp1)
 
 分享码: 琴叶姐妹的生日(4位数字)
 
